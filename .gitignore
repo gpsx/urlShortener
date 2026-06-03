@@ -1,0 +1,15 @@
+# Gradle and Android build artifacts
+/.gradle/
+/build/
+**/build/
+
+# IDE files
+/.idea/
+*.iml
+
+# Local machine configuration
+/local.properties
+
+# macOS
+.DS_Store
+
