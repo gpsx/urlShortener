@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Url Shortener</string>
+    <string name="shortener_title">URL Shortener</string>
+    <string name="shortener_input_label">Original URL</string>
+    <string name="shortener_input_placeholder">https://www.example.com</string>
+    <string name="shortener_button_label">Shorten</string>
+    <string name="shortener_history_title">In-memory History</string>
+    <string name="shortener_empty_history">No shortened URLs yet.</string>
+    <string name="shortener_url_copied">URL copied successfully!</string>
+    <string name="shortener_tap_to_copy">Tap to copy the short link</string>
+    <string name="shortener_clear_all">Clear all</string>
+    <string name="shortener_delete">Delete</string>
+    <string name="shortener_cancel">Cancel</string>
+    <string name="shortener_confirm_delete">Confirm deletion</string>
+    <string name="shortener_confirm_delete_message">Are you sure you want to delete this shortened URL?</string>
+    <string name="shortener_confirm_clear_all">Clear history</string>
+    <string name="shortener_confirm_clear_all_message">Are you sure you want to clear all history? This action cannot be undone.</string>
+</resources>
