@@ -1,4 +1,4 @@
-# Encurtador de URLs (Nubank Mobile Test)
+# Encurtador de URLs
 
 Este repositório contém a implementação de um encurtador de URLs para a plataforma Android. O principal objetivo deste projeto é demonstrar a aplicação prática de conceitos avançados de arquitetura de software, testabilidade automatizada, gerenciamento de estado previsível e legibilidade de código em um cenário de alta escala.
 
